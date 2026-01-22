@@ -1,0 +1,169 @@
+/* Reset simple */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between ;
+    align-items: center;
+    padding: 20px 60px ;
+    background: #1ae866;
+}
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 60px;
+    height: 70px;
+    background-color: rgb(163, 165, 164);
+}
+
+/* Logo */
+.logo img {
+    height: 60px;
+    nav-left: 60px;
+    
+}
+
+
+.nav a {
+    text-decoration: rgb(77, 77, 48);
+    margin: 0px 15px;
+    font-size: 20px;
+    font-weight: 500;
+    
+}
+
+.nav-btn {
+    padding: 10px 18px;
+    background: #230d03;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Button Contact */
+.btn-contact {
+    background-color: #e81a8b;
+    color: #ffffff !important;
+    padding: 8px 22px;
+    border-radius: 20px;
+    font-weight: 600;
+}
+/* Hover button */
+.btn-contact:hover {
+    background-color: #22b015;
+}
+
+/* Hover button */
+.btn-acceuil:hover {
+    background-color: #cf3b93;
+    border-radius: 20px;
+    padding: 8px 22px;
+}
+/* Hover button */
+.btn-work:hover {
+    background-color:#cf3b93;
+    border-radius: 20px;
+    padding: 8px 22px;
+}
+/* Hover button */
+.btn-services:hover {
+    background-color: #cf3b93;
+    border-radius: 20px;
+    padding: 8px 22px;
+}
+/* Hover button */
+.btn-about:hover {
+    background-color: #cf3b93;
+    border-radius: 20px;
+    padding: 8px 22px;
+}
+/* Hover button */
+.btn-blog:hover {
+    background-color: #cf3b93;
+    border-radius: 20px;
+    padding: 8px 22px;
+}
+
+.hero h1 {
+
+    color: #6925bc;
+    font-size: 48px;
+    margin-bottom: 15px;
+    
+}
+
+
+
+.hero-content p{
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+/*section title*/
+.section-title{
+    text-align: center;
+    font-size: 48px;
+    font-weight: 600;
+    margin-top: 40px;
+    margin-bottom: 30px;
+
+}
+
+
+/* HERO SECTION */
+.hero {
+    
+    height: 100vh;
+    background-image: url("") center/cover no-repeat;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding-top: 70px ;
+}
+.hero-btn {
+    padding: 14px 28px;
+    font-size: 16px;
+    background: #1a73e8;
+    color: white;
+    text-decoration: none;
+    
+    
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+}
+
+.tag {
+    padding: 8px 16px;
+    background-color: #230d03;
+    color: #ffffff;
+    border-radius: 999px;
+    font-size: 14x;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0,04s;
+}
+
+.tag:hover{
+    background-color: rgb(165, 149, 124);
+}
+
+
+
+
